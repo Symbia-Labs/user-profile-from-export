@@ -1,0 +1,28 @@
+[
+  {
+    "id": "conv-es-1",
+    "title": "Spanish compression",
+    "create_time": 1700000200,
+    "mapping": {
+      "u1": {
+        "id": "u1",
+        "message": {
+          "id": "u1",
+          "author": {"role": "user"},
+          "create_time": 1700000201,
+          "content": {"content_type": "text", "parts": ["hazlo mas corto y sin rodeos"]}
+        }
+      },
+      "u2": {
+        "id": "u2",
+        "message": {
+          "id": "u2",
+          "author": {"role": "user"},
+          "create_time": 1700000202,
+          "content": {"content_type": "text", "parts": ["demasiado largo, necesito resumen breve y directo"]}
+        }
+      }
+    },
+    "current_node": "u2"
+  }
+]

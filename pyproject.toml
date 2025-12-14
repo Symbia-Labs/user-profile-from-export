@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=67"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "user-profile-from-export"
+version = "0.1.0"
+description = "Offline, deterministic interaction profile derivation from OpenAI exports"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+upfe = "upfe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

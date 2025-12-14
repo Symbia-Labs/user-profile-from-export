@@ -1,0 +1,19 @@
+[
+  {
+    "id": "conv-min-1",
+    "title": "Baseline brevity",
+    "create_time": 1700000000,
+    "mapping": {
+      "u1": {
+        "id": "u1",
+        "message": {
+          "id": "u1",
+          "author": {"role": "user"},
+          "create_time": 1700000001,
+          "content": {"content_type": "text", "parts": ["Please give bullet points only."]}
+        }
+      }
+    },
+    "current_node": "u1"
+  }
+]

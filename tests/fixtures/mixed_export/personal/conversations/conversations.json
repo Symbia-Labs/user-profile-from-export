@@ -1,0 +1,28 @@
+[
+  {
+    "id": "conv-mix-1",
+    "title": "Mixed language and false positives",
+    "create_time": 1700000300,
+    "mapping": {
+      "u1": {
+        "id": "u1",
+        "message": {
+          "id": "u1",
+          "author": {"role": "user"},
+          "create_time": 1700000301,
+          "content": {"content_type": "text", "parts": ["This is too long-term thinking, but keep it inspirational."]}
+        }
+      },
+      "u2": {
+        "id": "u2",
+        "message": {
+          "id": "u2",
+          "author": {"role": "user"},
+          "create_time": 1700000302,
+          "content": {"content_type": "text", "parts": ["Por favor usa lista en markdown y se breve."]}
+        }
+      }
+    },
+    "current_node": "u2"
+  }
+]

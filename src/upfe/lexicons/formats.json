@@ -1,0 +1,26 @@
+{
+  "format_terms": [
+    "bullet",
+    "bullets",
+    "list",
+    "table",
+    "tables",
+    "json",
+    "yaml",
+    "markdown",
+    "md",
+    "code",
+    "pseudocode",
+    "diagram",
+    "ascii",
+    "plain",
+    "plaintext",
+    "outline",
+    "steps",
+    "checklist",
+    "plain english"
+  ],
+  "code_fence_markers": [
+    "```"
+  ]
+}

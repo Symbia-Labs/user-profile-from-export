@@ -1,0 +1,28 @@
+[
+  {
+    "id": "conv-typo-1",
+    "title": "Typos pushback",
+    "create_time": 1700000100,
+    "mapping": {
+      "u1": {
+        "id": "u1",
+        "message": {
+          "id": "u1",
+          "author": {"role": "user"},
+          "create_time": 1700000101,
+          "content": {"content_type": "text", "parts": ["this is tooooo loong, shrot and messy, shortn it"]}
+        }
+      },
+      "u2": {
+        "id": "u2",
+        "message": {
+          "id": "u2",
+          "author": {"role": "user"},
+          "create_time": 1700000102,
+          "content": {"content_type": "text", "parts": ["mas cortp por favor"]}
+        }
+      }
+    },
+    "current_node": "u2"
+  }
+]
